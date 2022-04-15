@@ -1,4 +1,4 @@
-### NATO faction
+# NATO faction
 
 This is an explanation of fn_factionNATO.sqf and how it works.
 
@@ -18,7 +18,7 @@ Every 10 seconds the main loop gets run. At the start of every loop, there are s
 
 `_lastSched` unknown
 
-### NATO resource gain
+## NATO resource gain
 
 Upon starting the mission, NATO will have 2000 resources.
 
