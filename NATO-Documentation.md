@@ -2,6 +2,9 @@
 
 This is an explanation of fn_factionNATO.sqf and how it works.
 
+
+## Main loop
+
 Every 10 seconds the main loop gets run. At the start of every loop, there are several variables that carry over: 
 
 `_abandoned` contains a list of towns to ignore, essentially. These are the towns that you control
