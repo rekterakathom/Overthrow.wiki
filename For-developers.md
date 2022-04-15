@@ -40,3 +40,6 @@ The first thing a custom mission needs is a file in the missions folder. Inside 
 
 Using this as a foundation, it is easy to add new missions to Overthrow. Remember to implement the mission so it is available to players through an NPC.
 
+**NATO faction**
+
+This is an explanation of fn_factionNATO.sqf and how it works.
