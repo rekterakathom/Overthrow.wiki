@@ -18,7 +18,7 @@ Every 10 seconds the main loop gets run. At the start of every loop, there are s
 
 `_lastSched` unknown
 
-## NATO resource gain
+### NATO resource gain
 
 Upon starting the mission, NATO will have 2000 resources.
 
