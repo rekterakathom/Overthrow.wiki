@@ -1,4 +1,4 @@
-NATO faction
+### NATO faction
 
 This is an explanation of fn_factionNATO.sqf and how it works.
 
@@ -17,3 +17,21 @@ Every 10 seconds the main loop gets run. At the start of every loop, there are s
 `_lastMin` unknown 
 
 `_lastSched` unknown
+
+## NATO resource gain
+
+Upon starting the mission, NATO will have 2000 resources.
+
+NATO will get additional resources every 10 seconds, according to this formula:
+
+`_resources = _resources + _gain + _resourceGain + ((round (_popControl * 0.01)) * _mul)`
+
+`_resources` is the amount of resources NATO currently has
+
+`_gain` is difficulty based: 0 on easy, 75 on medium and 150 on hard
+
+`_resourceGain` is interesting. Every time a BLUFOR unit gets killed.
+
+`_popControl` is the amount of population in resistance towns and cities.
+
+`_mul` is also difficulty based. 15 on easy, 25 on medium and 50 on hard.
