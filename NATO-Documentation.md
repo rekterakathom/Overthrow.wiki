@@ -30,7 +30,7 @@ NATO will get additional resources every 10 seconds, according to this formula:
 
 `_gain` is difficulty based: 0 on easy, 75 on medium and 150 on hard
 
-`_resourceGain` is interesting. Every time a BLUFOR unit gets killed.
+`_resourceGain` is interesting. Every time a BLUFOR unit gets killed, 1 is added to `_resourceGain`.
 
 `_popControl` is the amount of population in resistance towns and cities.
 
