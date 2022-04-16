@@ -23,7 +23,7 @@ Every 10 seconds the main loop gets run. At the start of every loop, there are s
 
 ## NATO resource gain
 
-Upon starting the mission, NATO will have 2000 resources.
+Upon starting the mission, NATO will have 2000 resources and they can have a maximum of 2500.
 
 NATO will get additional resources every loop, according to this formula:
 
