@@ -43,6 +43,8 @@ NATO will get additional resources every loop, according to this formula:
 
 This is the list of actions NATO will try to use their resources on (with cost in parenthesis), in order:
 
+Note: NATO will also spend extra if available upon sending a QRF, which is not included in this list. This covers only spending in fn_factionNato.sqf
+
 1. **Objective QRF** (cost * population multiplier)
 
 2. **Town QRF** (population * population multiplier)
