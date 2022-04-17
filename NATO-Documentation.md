@@ -55,7 +55,7 @@ Note: NATO will also spend extra if available upon sending a QRF, which is not i
 
 5. Scramble jets and helos (500 for jet, 350 for heli)
 
-6. **NATO gain resources (see formula)**
+6. **NATO gain resources (see formula above)**
 
 7. Counter towns (population * population multiplier)
 
