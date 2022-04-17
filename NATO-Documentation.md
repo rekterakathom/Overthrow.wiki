@@ -45,37 +45,37 @@ This is the list of actions NATO will try to use their resources on (with cost i
 
 Note: NATO will also spend extra if available upon sending a QRF, which is not included in this list. This covers only spending in fn_factionNato.sqf
 
-1. **Objective QRF** (cost * population multiplier)
+1. Objective QRF (cost * population multiplier)
 
-2. **Town QRF** (population * population multiplier)
+2. Town QRF (population * population multiplier)
 
-3. **Send patrol to low stability towns** (75 to 250)
+3. Send patrol to low stability towns (75 to 250)
 
-4. **Abandon towers** (100)
+4. Abandon towers (100)
 
-5. **Scramble jets and helos** (500 for jet, 350 for heli)
+5. Scramble jets and helos (500 for jet, 350 for heli)
 
 6. **NATO gain resources** (see formula)
 
-7. **Counter towns** (population * population multiplier)
+7. Counter towns (population * population multiplier)
 
-8. **Counter objectives** (cost * population multiplier)
+8. Counter objectives (cost * population multiplier)
 
-9. **Send a drone** (10)
+9. Send a drone (10)
 
-10. **Deploy a FOB** (500)
+10. Deploy a FOB (500)
 
-11. **Reinforce gendarmerie** (20)
+11. Reinforce gendarmerie (20)
 
-12. **Send a ground patrol** (150)
+12. Send a ground patrol (150)
 
-13. **Schedule a convoy** (500)
+13. Schedule a convoy (500)
 
-14. **Send an air patrol** (250)
+14. Send an air patrol (250)
 
-15. **Upgrade garrisons** (150)
+15. Upgrade garrisons (150)
 
-16. **Upgrade FOBs** (150 + upgrades: 300 for mortar, 50 for barrier, 150 for HMG)
+16. Upgrade FOBs (150 + upgrades: 300 for mortar, 50 for barrier, 150 for HMG)
 
 
 
