@@ -38,3 +38,5 @@ OverthrowMpLivonia.Enoch
 ```
 
 [**Faction values**](https://github.com/rekterakathom/Overthrow/blob/master/addons/overthrow_main/mission_component.hpp#L64)
+
+This page only covers all necessary information for setting up a OT Community Edition server. More information can be found on the [Overthrow wiki](https://overthrow.fandom.com/wiki/Dedicated_Server_Setup#How_to_run_a_dedicated_server).
