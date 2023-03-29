@@ -45,6 +45,8 @@ This is the list of actions NATO will try to use their resources on (with cost i
 
 Note: NATO will also spend extra if available upon sending a QRF, which is not included in this list. This covers only spending in fn_factionNato.sqf
 
+**First up is the "reactive phase" where NATO reacts to what is happening**
+
 1. Objective QRF (cost * population multiplier)
 
 2. Town QRF (population * population multiplier)
@@ -56,6 +58,8 @@ Note: NATO will also spend extra if available upon sending a QRF, which is not i
 5. Scramble jets and helos (500 for jet, 350 for heli)
 
 6. **NATO gain resources (see formula above)**
+
+**Next is the "active phase" where NATO will spend the resources left over from the reactive phase to do stuff**
 
 7. Counter towns (population * population multiplier)
 
