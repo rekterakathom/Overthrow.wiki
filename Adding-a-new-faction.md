@@ -8,6 +8,7 @@ Not all factions are created equal. Some have more content than others, and cert
 - The faction should have vehicles, including transport, APC, helicopters, armed vehicles, etc.
 
 **Step 1. Find the classname of your faction**
+
 This can be found by config browsing. Google can tell you more
 
 **Step 2. Add your faction classname to the mod**
