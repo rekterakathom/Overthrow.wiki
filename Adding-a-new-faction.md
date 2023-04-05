@@ -13,7 +13,7 @@ This can be found by config browsing. Google can tell you more
 
 **Step 2. Add your faction classname to the mod**
 - Add it to [``mission_component.hpp``](https://github.com/rekterakathom/Overthrow/blob/master/addons/overthrow_main/mission_component.hpp#L46)
-- Add it to [``fn_initOverthrow``](https://github.com/rekterakathom/Overthrow/blob/master/addons/overthrow_main/functions/fn_initOverthrow.sqf#L51)
+- Add it to [``fn_initOverthrow.sqf``](https://github.com/rekterakathom/Overthrow/blob/master/addons/overthrow_main/functions/fn_initOverthrow.sqf#L51)
 
 **Step 3. Try it out ingame**
 
