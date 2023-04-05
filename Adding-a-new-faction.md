@@ -4,7 +4,7 @@ This is a step by step guide on how to add a new faction. Some prior knowledge o
 
 Not all factions are created equal. Some have more content than others, and certain factions are better for Overthrow than others.
 - The faction must be BLUFOR for it to work in Overthrow.
-- The faction must have predefined groups
+- The faction must have predefined groups (more the merrier)
 - The faction should have vehicles, including transport, APC, helicopters, armed vehicles, etc.
 
 **Step 1. Find the classname of your faction**
