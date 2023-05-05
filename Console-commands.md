@@ -8,6 +8,6 @@ Useful console commands for debugging or fixing issues during the campaign.
 
 - - ``[player call OT_fnc_nearestTown, 0] call OT_fnc_stability;``
 
-- Set your money
+- Give yourself money (replace 0 with desired amount)
 
 - - ``player setVariable ["money", 0];``
