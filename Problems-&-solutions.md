@@ -8,3 +8,9 @@
 
 ### The game won't start no matter how long I wait
 - Reduce the amount of mods you have loaded. Overthrow has a breaking point when a lot of mods are loaded and might get stuck during loading with too many mods. If the game doesn't start even with the minimum possible amount of mods, please submit a bug report with the ``.rpt`` file included.
+
+### Vanilla things are still present when using a modded faction
+- Overthrow uses detection instead of presets for factions, and currently resorts to always using vanilla assets for some critical assets or things that don't have any detection logic. We hope to improve this over time, but currently vanilla assets will remain mixed with the modded assets, sorry for the inconvenience.
+
+### Other players on my server have inconsistencies in the game
+- Things like different prices in towns for different players, etc usually mean that other players are running a different version of Overthrow. Please ensure that all players are running **Overthrow: Community Edition specifically**. If the issue persists or appears on signature enabled servers, please submit a bug report with the ``.rpt`` file included and preferably the modlist
