@@ -2,6 +2,8 @@
 
 This is an explanation of fn_factionNATO.sqf and how it works.
 
+*Might not entirely be up-to-date*
+
 
 ## Main loop
 
