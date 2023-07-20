@@ -2,6 +2,9 @@
 
 *Note: this page uses ``Overthrow`` and ``Overthrow: Community Edition`` interchangeably even though it is always talking specifically about ``Overthrow: Community Edition``. Issues present in other versions are not covered in this page. Additionally support is not provided for other versions in the official Overthrow discord either.*
 
+### Have you tried turning it off and on again?
+- Often times problems go away by simply restarting the server. Try this before proceeding.
+
 ### Signature mismatch
 - This means your server doesn't have the *signature key* for Overthrow. You can get this key from the ``Overthrow-Community-Edition\keys`` folder. You need to place this in ``<server-root>\keys``. Alternatively you can disable signature verification **(not recommended unless you know the risks!)**
 
