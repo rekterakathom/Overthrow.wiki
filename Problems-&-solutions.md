@@ -2,9 +2,6 @@
 
 *Note: this page uses ``Overthrow`` and ``Overthrow: Community Edition`` interchangeably even though it is always talking specifically about ``Overthrow: Community Edition``. Issues present in other versions are not covered in this page. Additionally support is not provided for other versions in the official Overthrow discord either.*
 
-### Have you tried turning it off and on again?
-- Often times problems go away by simply restarting the server. Try this before proceeding.
-
 ### Signature mismatch
 - This means your server doesn't have the *signature key* for Overthrow. You can get this key from the ``Overthrow-Community-Edition\keys`` folder. You need to place this in ``<server-root>\keys``. Alternatively you can disable signature verification **(not recommended unless you know the risks!)**
 
@@ -19,5 +16,8 @@
 
 ### Other players on my server have inconsistencies in the game
 - Things like different prices in towns for different players, etc usually mean that other players are running a different version of Overthrow. Please ensure that all players are running **Overthrow: Community Edition specifically**. If the issue persists or appears on signature enabled servers, please submit a bug report with the ``.rpt`` file included and preferably the modlist
+
+### Have you tried turning it off and on again?
+- Often times problems go away by simply restarting the server.
 
 If your issue isn't covered on this page, or you'd like to inform us of a bug, please do so on the [official Overthrow discord server](https://discord.gg/gAYSGzEAYn).
