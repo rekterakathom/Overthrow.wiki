@@ -5,6 +5,9 @@
 ### Signature mismatch
 - This means your server doesn't have the *signature key* for Overthrow. You can get this key from the ``Overthrow-Community-Edition\keys`` folder. You need to place this in ``<server-root>\keys``. Alternatively you can disable signature verification **(not recommended unless you know the risks!)**
 
+### The AI is broken, won't move etc
+- Some mods are known to break Arma's intricate AI. Advanced Rappelling especially is known to break the AI. Check your modlist for potential causes to this issue.
+
 ### Gendarmerie / soldiers don't spawn / come after I've killed them
 - Overthrow uses logic in determining which areas reinforcements will be sent, and it might be that the town you are holding out in isn't currently being prioritized by this logic. You can force enemies to respawn by going outside of the spawn range and coming back. It is also possible that a bug has occurred but please test things out before submitting a bug report!
 
