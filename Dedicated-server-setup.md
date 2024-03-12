@@ -1,4 +1,24 @@
-This page contains information on how to set up your dedicated server for Overthrow.
+# Dedicated server setup
+
+## [Start by reading the official Arma 3 dedicated server tutorial](https://community.bistudio.com/wiki/Arma_3:_Dedicated_Server)
+
+This guide will assume that you have read through the above linked article and know how to manage and run your dedicated server, at least on a basic level.
+
+## Setup Overthrow
+
+### Mods
+Overthrow needs certain mods to be present, and because dedicated servers do not have automatic load orders, you need to make sure that your ``-mod`` parameter is setup correctly.
+
+The load order is:
+1. ``@CBA_A3``
+2. ``@ace``
+3. ``@Overthrow Community Edition``
+
+Which must be loaded in-order like so: ``-mod="@CBA_A3;@ace;@Overthrow Community Edition;"``
+
+The mods will also need server keys to be installed for clients to join proper. To do this copy the key signatures to your server's "Keys" folder as you would for any other mod. 
+
+### Configs
 
 ``server.cfg``
 This is where basically everything happens. **If you wish to change the mission parameters, you need to do it here!**
@@ -37,6 +57,8 @@ OverthrowMpMalden.Malden
 OverthrowMpLivonia.Enoch
 ```
 
-[**Faction values**](https://github.com/rekterakathom/Overthrow/blob/master/addons/overthrow_main/mission_component.hpp#L64)
+[**Values for the ``ot_enemy_faction`` parameter**](https://github.com/rekterakathom/Overthrow/blob/master/addons/overthrow_main/mission_component.hpp#L64)
 
-This page only covers all necessary information for setting up a OT Community Edition server. More information can be found on the [Overthrow wiki](https://overthrow.fandom.com/wiki/Dedicated_Server_Setup#How_to_run_a_dedicated_server).
+# Known issues & workarounds
+- Problem: Players are reporting that they get stuck on the loading scene, but host is ok.
+- Solution: The host needs to join the game first, and other players may join **only** after the host has loaded into the game (can walk around)
