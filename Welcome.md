@@ -6,6 +6,7 @@ As of 2024/03/12, this wiki is a work-in-progress! At times, you may need to ref
 # For players
 ### [Common problems & possible solutions](https://github.com/rekterakathom/Overthrow/wiki/Problems-&-solutions)
 ### [Dedicated Server set-up](https://github.com/rekterakathom/Overthrow/wiki/Dedicated-server-setup)
+### [Log files](https://github.com/rekterakathom/Overthrow/wiki/Log-files)
 
 # For developers
 ### [Console commands](https://github.com/rekterakathom/Overthrow/wiki/Console-commands)
