@@ -3,6 +3,8 @@ Here you will find information and documentation about on Overthrow Community Ed
 
 As of 2024/03/12, this wiki is a work-in-progress! At times, you may need to reference the [Overthrow Fandom wiki](https://overthrow.fandom.com/wiki/Overthrow_Wiki) (which is not maintained by me) to find *any* information on certain subjects.
 
+You can navigate this wiki through the menu on the right or by using the hyperlinks below.
+
 # For players
 ### [Common problems & possible solutions](https://github.com/rekterakathom/Overthrow/wiki/Problems-&-solutions)
 ### [Dedicated Server set-up](https://github.com/rekterakathom/Overthrow/wiki/Dedicated-server-setup)
