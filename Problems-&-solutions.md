@@ -5,6 +5,9 @@
 ### Signature mismatch
 - This means your server doesn't have the *signature key* for Overthrow. You can get this key from the ``Overthrow-Community-Edition\keys`` folder. You need to place this in ``<server-root>\keys``. Alternatively you can disable signature verification **(not recommended unless you know the risks!)**
 
+### Players are reporting that they get stuck on the loading scene, but host is ok.
+- The host needs to join the game first, and other players may join only after the host has loaded into the game (can walk around)
+
 ### The AI is broken, won't move etc
 - Some mods are known to break Arma's intricate AI. Advanced Rappelling especially is known to break the AI. Check your modlist for potential causes to this issue.
 
